@@ -1,5 +1,7 @@
 # QR Stylisé — React
 
+**Démo en ligne :** https://jomeiyouma.github.io/qr-stylise-react/
+
 Générateur de QR codes stylisés avec une UI claire, presets, dégradés, drag & drop du logo et exports PNG / SVG / JPG. **100 % côté navigateur.**
 
 ## Démarrer en local
