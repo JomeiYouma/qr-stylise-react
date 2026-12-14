@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useState } from 'react';
 import './App.css';
 import Controls from './components/Controls.jsx';
 import Preview from './components/Preview.jsx';
@@ -39,11 +39,6 @@ export default function App() {
     setActivePreset('aurora');
     showToast('Réinitialisé');
   };
-
-  // Mark preset inactive when user edits manually
-  useEffect(() => {
-    if (!activePreset) return;
-  }, [activePreset]);
 
   return (
     <>

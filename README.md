@@ -1,44 +1,40 @@
-# QR Stylisé — React
+# QR Stylisé
 
-**Démo en ligne :** https://jomeiyouma.github.io/qr-stylise-react/
+Styled QR code generator that runs entirely in the browser: colours, gradients, shapes, logo and PNG / SVG / JPG export.
 
-Générateur de QR codes stylisés avec une UI claire, presets, dégradés, drag & drop du logo et exports PNG / SVG / JPG. **100 % côté navigateur.**
+**Live demo:** https://jomeiyouma.github.io/qr-stylise-react/
 
-## Démarrer en local
+## Features
 
-```bash
-npm install
-npm run dev
-```
+- Live preview of the QR code as every setting changes.
+- Eight presets (Aurora, Sunset, Mono, Mint, Cyber, Rose, Ink, Paper) and a random style button.
+- Dot, corner frame and corner dot shapes; solid colour or linear / radial gradient for the dots.
+- Solid or transparent background with rounded corners; black & white mode for maximum scannability.
+- Centre logo by file picker or drag & drop, with size and margin controls.
+- Error correction level, size and quiet zone settings.
+- Download as PNG, SVG or JPG, or copy the PNG to the clipboard.
+- Export / import the whole configuration as a single copy-paste token.
+- Nothing is uploaded: generation happens client-side.
 
-Ouvre http://localhost:5173.
-
-## Build & déploiement GitHub Pages
-
-```bash
-npm run build
-```
-
-Le dossier `dist/` est prêt. Pour un push automatique sur la branche `gh-pages` :
-
-```bash
-npm run deploy
-```
-
-(installe et utilise `gh-pages` via `npx`.)
-
-Si tu déploies à la racine du dépôt, l'option `base: './'` de `vite.config.js` rend tout fonctionnel sans changer la config selon le sous-chemin.
-
-### Étapes complètes
-
-1. Créer un dépôt GitHub (ex: `qr-stylise`).
-2. `git init && git add . && git commit -m "init"` puis `git branch -M main`
-3. `git remote add origin https://github.com/<user>/qr-stylise.git && git push -u origin main`
-4. `npm run deploy`
-5. **Settings → Pages** : source = branche `gh-pages`.
+The interface is in French.
 
 ## Stack
 
-- React 18 + Vite
-- [qr-code-styling](https://github.com/kozakdenys/qr-code-styling)
-- CSS vanilla, design glass/aurora maison
+React 18, Vite, [qr-code-styling](https://github.com/kozakdenys/qr-code-styling), Three.js with React Three Fiber (animated "Silk" shader background), vanilla CSS.
+
+## Run locally
+
+```bash
+npm install
+npm run dev       # development server on http://localhost:5180
+npm run build     # production build in dist/
+npm run preview   # serve the production build
+```
+
+Pushing to `main` builds the app and deploys it to GitHub Pages
+(`.github/workflows/deploy.yml`). `base: './'` in `vite.config.js` keeps the
+build working from any sub-path.
+
+## Context
+
+Personal project.
